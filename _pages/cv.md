@@ -47,7 +47,7 @@ RESEARCH EXPERIENCE
 
 
 
-* **October 2023 - March 2024: Boeing Global Service Jeppesen Cockpit Design Project (Group Work)**
+* **October 2023 - March 2024: Boeing Global Service Jeppesen, Cockpit Design Project (Group Work)**
   * [Institute of Flight Systems and Automatic Control](https://www.fsr.tu-darmstadt.de/index.en.jsp).
   * Topic: Integration of a Steering Wheel and a Conventional Yoke in a Flight Control System. 
   * About: Led a team of 4. Designed a cockpit using Siemens NX, enabling translational and rotational steering-wheel movement to act as a flight control system.
@@ -65,7 +65,7 @@ RESEARCH EXPERIENCE
   * About: Led a team of 5. Engineered a machine learning framework to evaluate fault tolerance in electric aircraft using high-frequency digital twin datasets. Modeled real-world sensor noise, delays, and data corruption in MATLAB to test the robustness of multiple diagnostic classifiers. Translated model performance drop-offs into actionable hardware specifications for onboard data logging systems. Derived design requirements for onboard data-logger hardware for condition-monitoring concepts and measurement-aggregation hardware for hybrid electric flight systems.
   * Advisor: [Uwe Klingauf](https://www.fsr.tu-darmstadt.de/fsr/mitarbeiter_15/mitarbeitende/mitarbeiter_details_fsr_8591.en.jsp)
 
-* **October 2022 - March 2023: [AZO Company](https://www.azo.com/en-de/) Machine Learning Project (Group Work)**
+* **October 2022 - March 2023: [AZO Company](https://www.azo.com/en-de/), Machine Learning Project (Group Work)**
   * [Institute of Flight Systems and Automatic Control](https://www.fsr.tu-darmstadt.de/index.en.jsp).
   * Topic: Data-Driven System Health & Predictive Maintenance Strategy for Bulk Handling Systems.
   * About: Led a team of 6. Analyzed multi-year continuous bulk-handling data to identify operational degradation patterns and established data-synchronization protocols to support Industry 4.0 condition monitoring.
